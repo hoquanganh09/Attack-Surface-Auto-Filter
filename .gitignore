@@ -1,0 +1,24 @@
+# User requested ignore
+HDSD_VI.md
+
+# Gradle
+.gradle
+build/
+out/
+.gradle-dist/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java
+*.class
+*.log
+
+# Project artifacts (if any local saves)
+*.asaf
+attack-surface-checklist.xlsx
+
+# OS
+Thumbs.db
+.DS_Store
